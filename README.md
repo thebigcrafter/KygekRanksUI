@@ -1,10 +1,15 @@
-<h1 align="center">KygekRanksUI</h1>
+# KygekRanksUI
 
-<p align="center">
-<a href="https://github.com/thebigcrafter/KygekRanksUI/releases"><img src="https://img.shields.io/github/downloads/thebigcrafter/KygekRanksUI/total?style=for-the-badge" alt="GitHub downloads" /></a>
-<a href="https://github.com/thebigcrafter/KygekRanksUI#GPL-3.0-1"><img src="https://img.shields.io/github/license/thebigcrafter/KygekRanksUI?style=for-the-badge" alt="license" /></a>
-<a href="https://discord.gg/PykBfE2TZ9"><img src="https://img.shields.io/discord/1087729577004122112?color=7289DA&label=discord&logo=discord&style=for-the-badge" alt="discord" /></a>
-</p>
+[![Build](https://github.com/thebigcrafter/KygekRanksUI/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/thebigcrafter/KygekRanksUI/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/thebigcrafter/KygekRanksUI)](https://github.com/thebigcrafter/KygekRanksUI/releases)
+[![Downloads](https://img.shields.io/github/downloads/thebigcrafter/KygekRanksUI/total)](https://github.com/thebigcrafter/KygekRanksUI/releases)
+[![License](https://img.shields.io/github/license/thebigcrafter/KygekRanksUI)](LICENSE)
+[![Discord](https://img.shields.io/discord/1087729577004122112?label=Discord&color=5865F2&logo=discord)](https://discord.gg/PykBfE2TZ9)
+
+## Requirements
+
+- PHP 8.4.
+- Axolotl-PM API 5.0.0 minimum, with compatibility checked through PocketMine-MP release 5.52.0.
 
 # 📖 About
 
