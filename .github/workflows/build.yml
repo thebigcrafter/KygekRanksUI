@@ -17,7 +17,7 @@ jobs:
       fail-fast: false
       matrix:
         axolotl-ref: ['5.0.0', '5.52.0']
-    uses: AxolotlBucketLabs/DevTools/.github/workflows/build-plugin.yml@ced366aefd00f3023100319bb69bc1d650a91ccc # DevTools v4
+    uses: AxolotlBucketLabs/DevTools/.github/workflows/build-plugin.yml@b5331500e965ece802a81a066045340b625ac41b # DevTools v4.2.0
     with:
       axolotl-ref: ${{ matrix.axolotl-ref }}
       prepare-dependencies: true
